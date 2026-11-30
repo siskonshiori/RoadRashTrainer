@@ -57,25 +57,6 @@
 5. 多车手模式在安装启动器时生成 `RoadRash95_run.exe`：在游戏镜像尾部注入 `.rrmod` / `.rrdata` 数据块，并完成重定位与名册指针切换。
 6. 关闭游戏后所有运行时补丁自然消失；卸载启动器会还原原始文件。
 
-## 仓库应包含的文件
-
-开源仓库只需要以下文件（建议把目录重命名为 `RoadRashTrainer`）：
-
-```text
-TrainerApp.cs        主程序：UI、进程附加、补丁安装、所有功能逻辑
-RacerPatchData.cs    多车手扩展所需的补丁清单、重定位表与数据
-game.ico             编译时写入 EXE 的图标
-README.md            本文件
-LICENSE              MIT 许可证
-```
-
-可选补充：
-
-```text
-.gitignore           忽略构建产物、日志、游戏文件
-screenshots/         界面截图（注意不要包含游戏素材）
-```
-
 **不要提交**以下内容：
 
 - 游戏本体与资源：`RoadRash95.exe`、`RoadRash95_orig.exe`、`RoadRash95_run.exe`、`*.DLL`、`AUDIO/`、`DATA/`、`IMAGES/`、`VIDEO/`、`TEXT/`、`*.RRS`、`installScript.vdf`、`steam_autocloud.vdf`

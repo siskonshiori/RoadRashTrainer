@@ -65,8 +65,6 @@
 - 构建产物：`RoadRashTrainer.exe`、`RoadRashTrainer_new.exe`、`TestModule.exe`、`__pycache__/`
 - 历史实验文件：`TrainerApp.cpp`、`TrainerCore.cpp`、`app.rc`、旧 `build.cmd`、`apply_v*.py`、`gen_cave*.py`、`cave*.bin`、`_*.py`、`_*.txt`、`test_*.py`
 
-> `RacerPatchData.cs` 中的多车手补丁数据来自对参考修改器的逆向整理。公开仓库前请自行确认相关授权与合规性。
-
 ## 构建
 
 项目没有 `.sln` / `.csproj`，直接使用 .NET Framework 自带的 C# 编译器即可。
